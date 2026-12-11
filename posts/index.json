@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "title": "Cigars & Wraps: Humidor Basics",
+      "date": "2026-12-11",
+      "url": "posts/html/2026-12-11-cigars-wraps-humidor-basics.html",
+      "excerpt": "Cigars & Wraps: Humidor Basics \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
+      "category": "General"
+    },
+    {
       "title": "Smoking Accessories: Spotlight",
       "date": "2026-12-10",
       "url": "posts/html/2026-12-10-smoking-accessories-spotlight.html",
@@ -404,13 +411,6 @@
       "date": "2026-10-12",
       "url": "posts/html/2026-10-12-thc-thca-compliance-label-literacy.html",
       "excerpt": "THC/THCa (compliance): Label Literacy \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
-      "category": "General"
-    },
-    {
-      "title": "Smoking Accessories: Pro Tips",
-      "date": "2026-10-11",
-      "url": "posts/html/2026-10-11-smoking-accessories-pro-tips.html",
-      "excerpt": "Smoking Accessories: Pro Tips \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
       "category": "General"
     }
   ]
