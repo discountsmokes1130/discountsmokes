@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "title": "Grinders: Travel Options",
+      "date": "2026-12-12",
+      "url": "posts/html/2026-12-12-grinders-travel-options.html",
+      "excerpt": "Grinders: Travel Options \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
+      "category": "General"
+    },
+    {
       "title": "Cigars & Wraps: Humidor Basics",
       "date": "2026-12-11",
       "url": "posts/html/2026-12-11-cigars-wraps-humidor-basics.html",
@@ -404,13 +411,6 @@
       "date": "2026-10-13",
       "url": "posts/html/2026-10-13-thc-thca-compliance-beginner-tips.html",
       "excerpt": "THC/THCa (compliance): Beginner Tips \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
-      "category": "General"
-    },
-    {
-      "title": "THC/THCa (compliance): Label Literacy",
-      "date": "2026-10-12",
-      "url": "posts/html/2026-10-12-thc-thca-compliance-label-literacy.html",
-      "excerpt": "THC/THCa (compliance): Label Literacy \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
       "category": "General"
     }
   ]
