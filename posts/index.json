@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "title": "Grinders: Popular Brands",
+      "date": "2026-12-16",
+      "url": "posts/html/2026-12-16-grinders-popular-brands.html",
+      "excerpt": "Grinders: Popular Brands \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
+      "category": "General"
+    },
+    {
       "title": "Vapes & Disposables: Leak Prevention",
       "date": "2026-12-15",
       "url": "posts/html/2026-12-15-vapes-disposables-leak-prevention.html",
@@ -404,13 +411,6 @@
       "date": "2026-10-17",
       "url": "posts/html/2026-10-17-detox-no-medical-claims-what-to-know.html",
       "excerpt": "Detox (no medical claims): What to Know \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
-      "category": "General"
-    },
-    {
-      "title": "Gummies (no medical claims): Beginners Guide",
-      "date": "2026-10-16",
-      "url": "posts/html/2026-10-16-gummies-no-medical-claims-beginners-guide.html",
-      "excerpt": "Gummies (no medical claims): Beginners Guide \u2014 helpful tips and in-store guidance from Discount Smokes in Westport (Kansas City).",
       "category": "General"
     }
   ]
